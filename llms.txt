@@ -1,0 +1,33 @@
+# Cartelux
+
+> Cartelux is an automated marketing and adtech platform for automotive OEMs, distributors and dealer groups. Brands upload their creative, video and display assets once; every dealer in the network can then personalise, localise and publish brand-compliant digital campaigns in about 60 seconds, with performance visible across the whole network.
+
+Cartelux Australia Pty Ltd was founded in 2012 by Joshua Williams and is headquartered in Mooloolaba, Queensland, Australia. The platform is media-channel agnostic: it automates media buying, integrations, asset localisation and approvals so campaigns can run across channels from one place. Automotive brands that have used Cartelux include Ford, Renault, MINI, BMW, Kia, Toyota, Honda, Nissan and Aston Martin.
+
+## Who it is for
+
+- Automotive OEMs and national sales companies that need consistent, on-brand marketing across their dealer network
+- Distributors and large dealer groups that want local campaigns without agency rework for every location
+- Network and retail marketing teams who need visibility of campaign performance across every dealer
+
+## What it does
+
+- Central source of truth for creative, video and display assets, shared with the retail network
+- Localisation and personalisation of assets for each dealer and campaign: product, aftersales and financial services
+- Omnichannel publishing with automated media buying and approvals
+- Network-wide analytics and reporting
+
+## Pages
+
+- [Home](https://cartelux.ai/): overview of the platform
+- [Solutions](https://cartelux.ai/solutions): how the platform works, with customer examples
+- [About](https://cartelux.ai/about): company history and management team
+- [Press](https://cartelux.ai/press): news coverage and announcements
+- [Investors](https://cartelux.ai/investors): investor information
+- [Careers](https://cartelux.ai/careers): open roles
+- [Request a demo](https://cartelux.ai/request-demo): book a walkthrough with the team
+
+## Contact
+
+- Website: https://cartelux.ai
+- LinkedIn: https://www.linkedin.com/company/cartelux

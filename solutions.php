@@ -4,10 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Solutions &mdash; Cartelux</title>
-  <meta name="description" content="Cartelux enables automotive retail networks to centralise and strengthen all digital marketing activity.">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'Centralised Dealer Marketing for Automotive Brands | Cartelux',
+    'description' => 'How Cartelux lets automotive brands centralise dealer marketing: localised, brand-compliant campaigns for every dealer, with network-wide analytics.',
+    'path' => '/solutions',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

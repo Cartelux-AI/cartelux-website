@@ -4,10 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Request Demo &mdash; Cartelux</title>
-  <meta name="description" content="Book a walkthrough of the Cartelux platform with our team.">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'Request a Demo | Cartelux Dealer Marketing Platform',
+    'description' => 'Book a walkthrough of the Cartelux platform and see how your dealer network can launch brand-compliant local campaigns in under 60 seconds.',
+    'path' => '/request-demo',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

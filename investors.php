@@ -4,10 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Investors &mdash; Cartelux</title>
-  <meta name="description" content="We're on a mission to transform the digital marketing industry &mdash; and are looking for partners and investors who share this vision.">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'Investors | Cartelux',
+    'description' => 'Cartelux is transforming how automotive brands market through their retail networks, and is looking for partners and investors who share this vision.',
+    'path' => '/investors',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

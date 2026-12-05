@@ -8,11 +8,17 @@ $asset_base = '/';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page Not Found &mdash; Cartelux</title>
-  <meta name="description" content="The page you're looking for doesn't exist or has moved.">
+  <?php
+  $seo = [
+    'title' => 'Page Not Found | Cartelux',
+    'description' => 'The page you\'re looking for doesn\'t exist or has moved.',
+    'path' => '/404',
+    'noindex' => true,
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
   <meta name="robots" content="noindex, follow">
 
-  <link rel="icon" href="/images/cartelux-logo.png" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

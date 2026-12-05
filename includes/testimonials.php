@@ -12,7 +12,7 @@
           <figure class="testimonial-slide">
             <blockquote>&ldquo;The Cartelux platform is a true evolution in automotive retail marketing.&rdquo;</blockquote>
             <figcaption class="who">
-              <img class="avatar" src="images/quote-logo-alex.jpg" alt="" width="72" height="72" loading="lazy">
+              <img class="avatar" src="images/quote-logo-alex.jpg" alt="Alex McLean, BMW ANZ" width="72" height="72" loading="lazy">
               <div>
                 <div class="name">Alex McLean</div>
                 <div class="role">Head of Marketing, BMW ANZ</div>
@@ -25,7 +25,7 @@
           <figure class="testimonial-slide">
             <blockquote>&ldquo;Cartelux is enabling MINI to deliver cohesive, integrated digital campaigns in a way that was previously much more laborious.&rdquo;</blockquote>
             <figcaption class="who">
-              <img class="avatar" src="images/quote-logo-victoria.jpg" alt="" width="72" height="72" loading="lazy">
+              <img class="avatar" src="images/quote-logo-victoria.jpg" alt="Victoria Abbass, MINI ANZ" width="72" height="72" loading="lazy">
               <div>
                 <div class="name">Victoria Abbass</div>
                 <div class="role">Retail and Network Marketing Manager, MINI ANZ</div>
@@ -39,7 +39,7 @@
           <figure class="testimonial-slide">
             <blockquote>&ldquo;Cartelux is the future of performance-driven retail marketing, offering an entirely new playground of marketing alignment across tiers.&rdquo;</blockquote>
             <figcaption class="who">
-              <img class="avatar" src="images/quote-logo-nikolas.jpg" alt="" width="72" height="72" loading="lazy">
+              <img class="avatar" src="images/quote-logo-nikolas.jpg" alt="Nikolas Souliotis, Kia Australia" width="72" height="72" loading="lazy">
               <div>
                 <div class="name">Nikolas Souliotis</div>
                 <div class="role">Digital Marketing Manager, Kia Australia</div>
@@ -53,7 +53,7 @@
           <figure class="testimonial-slide">
             <blockquote>&ldquo;Working with Cartelux we have been able to provide a new way for Kia to create engaging video content for its dealers at scale.&rdquo;</blockquote>
             <figcaption class="who">
-              <img class="avatar" src="images/quote-logo-randy.jpg" alt="" width="72" height="72" loading="lazy">
+              <img class="avatar" src="images/quote-logo-randy.jpg" alt="Randy Han, Google" width="72" height="72" loading="lazy">
               <div>
                 <div class="name">Randy Han</div>
                 <div class="role">Global Lead Automotive, Google</div>
@@ -67,7 +67,7 @@
           <figure class="testimonial-slide">
             <blockquote>&ldquo;Cartelux allows dealers to participate in Google&rsquo;s global knowledge pool, creating access to campaign professionality &mdash; simple and time efficient.&rdquo;</blockquote>
             <figcaption class="who">
-              <img class="avatar" src="images/quote-logo-irin.jpg" alt="" width="72" height="72" loading="lazy">
+              <img class="avatar" src="images/quote-logo-irin.jpg" alt="Irin Khandhajavana, Google" width="72" height="72" loading="lazy">
               <div>
                 <div class="name">Irin Khandhajavana</div>
                 <div class="role">SEA &amp; MENA Lead Automotive, Google</div>
@@ -95,7 +95,7 @@
           <figure class="testimonial-slide">
             <blockquote>&ldquo;The pilot showcased the competitive advantage we gained by using the Cartelux software.&rdquo;</blockquote>
             <figcaption class="who">
-              <img class="avatar" src="images/quote-logo-elena.jpg" alt="" width="72" height="72" loading="lazy">
+              <img class="avatar" src="images/quote-logo-elena.jpg" alt="Elena Woods, Renault Australia" width="72" height="72" loading="lazy">
               <div>
                 <div class="name">Elena Woods</div>
                 <div class="role">Marketing Communications Manager, Renault Australia</div>

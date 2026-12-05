@@ -4,10 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Press &mdash; Cartelux</title>
-  <meta name="description" content="Keep up to date with Cartelux's latest achievements as we empower the world's most innovative brands.">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'Press and News | Cartelux',
+    'description' => 'The latest Cartelux news and announcements, including partnerships with automotive brands such as Ford, Renault, MINI and Kia.',
+    'path' => '/press',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
