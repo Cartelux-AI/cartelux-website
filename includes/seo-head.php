@@ -59,8 +59,13 @@ $org = [
     'legalName'   => 'Cartelux Australia Pty Ltd',
     'url'         => $site_url . '/',
     'logo'        => $site_url . '/images/cartelux-logo.png',
-    'description' => 'Cartelux is an automated marketing and adtech platform for automotive OEMs, distributors and dealer groups. It lets brands create, localise, amplify and measure brand-compliant digital campaigns across their whole retail network.',
-    'foundingDate' => '2012',
+    'description' => 'Cartelux is an automated marketing and adtech platform for automotive OEMs, distributors and dealer groups. It lets brands create, localise, amplify and measure brand-compliant digital campaigns across their whole retail network. The Cartelux brand began in 2012 as a digital video agency; the adtech company, Cartelux Australia Pty Ltd, was incorporated in 2018.',
+    'foundingDate' => '2018-03-02',
+    'founder'     => ['@type' => 'Person', 'name' => 'Joshua Williams'],
+    'identifier'  => [
+        ['@type' => 'PropertyValue', 'propertyID' => 'ABN', 'value' => '88 624 773 422'],
+        ['@type' => 'PropertyValue', 'propertyID' => 'ACN', 'value' => '624 773 422'],
+    ],
     'address'     => [
         '@type'           => 'PostalAddress',
         'streetAddress'   => 'Level 2, 77 Esplanade',
