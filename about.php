@@ -7,7 +7,7 @@
   <?php
   $seo = [
     'title' => 'About Cartelux | Our Story and Management Team',
-    'description' => 'Cartelux began in 2012 as a digital video agency and became an adtech company in 2018, helping global automotive brands stay locally relevant. Meet the team.',
+    'description' => 'Cartelux began in 2012 as a video agency and launched its adtech platform in 2020, helping global automotive brands stay locally relevant. Meet the team.',
     'path' => '/about',
   ];
   include __DIR__ . '/includes/seo-head.php';
