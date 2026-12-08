@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Solutions &mdash; Cartelux</title>
   <meta name="description" content="Cartelux enables automotive retail networks to centralise and strengthen all digital marketing activity.">
+  <link rel="canonical" href="https://cartelux.ai/solutions">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 

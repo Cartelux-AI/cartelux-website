@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Careers &mdash; Cartelux</title>
   <meta name="description" content="Cartelux is powered by a team of creative, innovative problem-solvers aiming to change how marketing is done across retail networks.">
+  <link rel="canonical" href="https://cartelux.ai/careers">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 
