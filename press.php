@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Press &mdash; Cartelux</title>
   <meta name="description" content="Keep up to date with Cartelux's latest achievements as we empower the world's most innovative brands.">
+  <link rel="canonical" href="https://cartelux.ai/press">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 

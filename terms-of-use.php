@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terms of Use &mdash; Cartelux</title>
   <meta name="description" content="More information on Cartelux's terms of use.">
+  <link rel="canonical" href="https://cartelux.ai/terms-of-use">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 

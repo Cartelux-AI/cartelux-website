@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Request Demo &mdash; Cartelux</title>
   <meta name="description" content="Book a walkthrough of the Cartelux platform with our team.">
+  <link rel="canonical" href="https://cartelux.ai/request-demo">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 

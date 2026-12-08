@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cartelux &mdash; Adtech for retail networks</title>
   <meta name="description" content="Cartelux empowers automotive retailers to create and measure hyper-local, brand-compliant digital marketing campaigns in less than 60 seconds.">
+  <link rel="canonical" href="https://cartelux.ai/">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 

@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy &mdash; Cartelux</title>
   <meta name="description" content="More information on Cartelux's consumer privacy protections.">
+  <link rel="canonical" href="https://cartelux.ai/privacy-policy">
 
   <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
 
