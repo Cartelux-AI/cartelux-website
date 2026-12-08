@@ -4,11 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cartelux &mdash; Adtech for retail networks</title>
-  <meta name="description" content="Cartelux empowers automotive retailers to create and measure hyper-local, brand-compliant digital marketing campaigns in less than 60 seconds.">
-  <link rel="canonical" href="https://cartelux.ai/">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'Cartelux | Automotive Dealer Network Marketing Platform',
+    'description' => 'Cartelux helps automotive OEMs and dealer groups launch and measure hyper-local, brand-compliant campaigns across their dealer network in under 60 seconds.',
+    'path' => '/',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

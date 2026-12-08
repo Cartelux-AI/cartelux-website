@@ -15,7 +15,7 @@
       </li>
 
       <li class="timeline-item">
-        <div class="timeline-marker"><span>2018</span></div>
+        <div class="timeline-marker"><span>2019</span></div>
         <div class="timeline-body">
           <h3>First adtech client</h3>
           <p>To address this, Cartelux began developing an adtech solution to help synergise cross-tier video campaigns. Mini Australia became the first client to work with the platform, which was tailored and developed to meet its unique needs.</p>

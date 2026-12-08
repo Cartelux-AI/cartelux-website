@@ -4,11 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About &mdash; Cartelux</title>
-  <meta name="description" content="Cartelux was founded in 2012 and has grown into an adtech platform that helps global brands stay locally relevant. Meet the team behind it.">
-  <link rel="canonical" href="https://cartelux.ai/about">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'About Cartelux | Our Story and Management Team',
+    'description' => 'Cartelux began in 2012 as a video agency and launched its adtech platform in 2020, helping global automotive brands stay locally relevant. Meet the team.',
+    'path' => '/about',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

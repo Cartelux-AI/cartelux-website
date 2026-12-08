@@ -4,11 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Careers &mdash; Cartelux</title>
-  <meta name="description" content="Cartelux is powered by a team of creative, innovative problem-solvers aiming to change how marketing is done across retail networks.">
-  <link rel="canonical" href="https://cartelux.ai/careers">
-
-  <link rel="icon" href="images/cartelux-logo.png" type="image/svg+xml">
+  <?php
+  $seo = [
+    'title' => 'Careers at Cartelux | Join Our Automotive Adtech Team',
+    'description' => 'Cartelux is powered by a team of creative, innovative problem-solvers aiming to change how marketing is done across automotive retail networks. See open roles.',
+    'path' => '/careers',
+  ];
+  include __DIR__ . '/includes/seo-head.php';
+  ?>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
