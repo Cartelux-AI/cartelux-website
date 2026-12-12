@@ -7,7 +7,7 @@
   <?php
   $seo = [
     'title' => 'Investors | Cartelux',
-    'description' => 'Cartelux is transforming how automotive brands market through their retail networks, and is looking for partners and investors who share this vision.',
+    'description' => 'Cartelux runs demand for automotive dealer networks on one neutral platform across brands and markets. Investor information and corporate governance.',
     'path' => '/investors',
   ];
   include __DIR__ . '/includes/seo-head.php';

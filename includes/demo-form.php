@@ -1,10 +1,10 @@
 <section class="demo-form-section">
   <div class="demo-form-col demo-form-col--info">
-    <p class="demo-form-quote">Please leave your details and our helpful team will get in touch to organize a demo of the Cartelux platform.</p>
+    <p class="demo-form-quote">Leave your details and our team will be in touch to show you how Cartelux would run demand across your dealer network.</p>
   </div>
 
   <div class="demo-form-col demo-form-col--form">
-    <h2>Request Demo</h2>
+    <h2>Book a demo</h2>
 
     <form id="demo-form" novalidate>
       <div class="form-field">
@@ -18,8 +18,30 @@
       </div>
 
       <div class="form-field">
-        <label for="demo-email">Company Email*</label>
+        <label for="demo-email">Work email*</label>
         <input type="email" id="demo-email" name="companyEmail" required autocomplete="email">
+      </div>
+      <div class="form-field">
+        <label for="demo-company">Company*</label>
+        <input type="text" id="demo-company" name="company" required autocomplete="organization">
+      </div>
+      <div class="form-field">
+        <label for="demo-role">Role*</label>
+        <input type="text" id="demo-role" name="role" required autocomplete="organization-title">
+      </div>
+      <div class="form-field">
+        <label for="demo-network">Network size (number of dealers)</label>
+        <select id="demo-network" name="networkSize">
+          <option value="">Select</option>
+          <option>1 to 9</option>
+          <option>10 to 49</option>
+          <option>50 to 199</option>
+          <option>200+</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="demo-country">Country*</label>
+        <input type="text" id="demo-country" name="country" required autocomplete="country-name">
       </div>
 
       <div class="form-field">
@@ -27,10 +49,11 @@
         <input type="tel" id="demo-phone" name="phone" autocomplete="tel">
       </div>
 
+      <p class="demo-form-consent">By submitting, you agree that Cartelux may contact you about this request. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAAE7jrwvczx7bc8uZ"></div>
 
       <button type="submit" class="demo-form-submit">
-        <span class="demo-form-submit-label">SEND</span>
+        <span class="demo-form-submit-label">BOOK A DEMO</span>
       </button>
     </form>
 

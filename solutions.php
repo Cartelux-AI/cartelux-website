@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php
   $seo = [
-    'title' => 'Centralised Dealer Marketing for Automotive Brands | Cartelux',
-    'description' => 'How Cartelux lets automotive brands centralise dealer marketing: localised, brand-compliant campaigns for every dealer, with network-wide analytics.',
+    'title' => 'How Cartelux works | Dealer network marketing across digital channels',
+    'description' => 'One brief in, dealer-ready campaigns out. How Cartelux localises, launches and reports campaigns for every dealer in a network.',
     'path' => '/solutions',
   ];
   include __DIR__ . '/includes/seo-head.php';

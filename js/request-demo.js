@@ -19,6 +19,10 @@
       lastName: form.lastName.value.trim(),
       companyEmail: form.companyEmail.value.trim(),
       phone: form.phone.value.trim(),
+      company: form.company.value.trim(),
+      role: form.role.value.trim(),
+      networkSize: form.networkSize.value,
+      country: form.country.value.trim(),
       turnstileToken: turnstileField ? turnstileField.value : '',
     };
 
@@ -44,7 +48,7 @@
           }
 
           submitLabel.textContent = 'SENT';
-          form.querySelectorAll('input').forEach(function (input) { input.disabled = true; });
+          form.querySelectorAll('input, select').forEach(function (input) { input.disabled = true; });
           message.hidden = false;
           message.classList.remove('demo-form-message--error');
           message.textContent = "Thanks! Our team will be in touch shortly to schedule your demo.";
@@ -53,7 +57,7 @@
       .catch(function (err) {
         clearTimeout(timeout);
         submitButton.disabled = false;
-        submitLabel.textContent = 'SEND';
+        submitLabel.textContent = 'BOOK A DEMO';
         message.hidden = false;
         message.classList.add('demo-form-message--error');
         message.textContent = (err && err.message) || 'Something went wrong sending your request. Please try again or email us directly.';

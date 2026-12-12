@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php
   $seo = [
-    'title' => 'Cartelux | Automotive Dealer Network Marketing Platform',
-    'description' => 'Cartelux helps automotive OEMs and dealer groups launch and measure hyper-local, brand-compliant campaigns across their dealer network in under 60 seconds.',
+    'title' => 'Cartelux | The AI demand engine for automotive networks',
+    'description' => 'Cartelux runs every dealer\'s local demand on one platform. Dealer-ready campaigns on Google, Meta and other digital channels, live in days, with leads reported by dealer.',
     'path' => '/',
   ];
   include __DIR__ . '/includes/seo-head.php';

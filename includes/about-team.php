@@ -8,12 +8,12 @@
       <div class="person">
         <img src="images/About/josh-williams2.jpg" alt="Josh Williams, Cartelux founder" width="88" height="88" loading="lazy">
         <h3>Josh Williams</h3>
-        <p class="role">Founder &amp; CEO</p>
+        <p class="role">Founder and Managing Director</p>
         <button type="button" class="bio-toggle" aria-expanded="false" aria-controls="bio-josh">
           <span class="bio-toggle-label">Read bio</span>
           <span class="bio-toggle-icon" aria-hidden="true"></span>
         </button>
-        <p class="bio" id="bio-josh">Seasoned founder, Director and CEO having founded Cartelux and Autoreviewa.</p>
+        <p class="bio" id="bio-josh">Josh founded Cartelux and leads its strategy, product and work with automotive networks around the world.</p>
       </div>
 
       <div class="person">

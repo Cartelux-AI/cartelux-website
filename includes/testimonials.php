@@ -1,7 +1,7 @@
 <section class="section testimonials">
   <div class="wrap">
     <div class="section-head">
-      <h2>Trusted by the world&rsquo;s leading automotive brands</h2>
+      <h2>Trusted by the world&rsquo;s leading and challenger brands</h2>
     </div>
   </div>
 

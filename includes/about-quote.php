@@ -6,7 +6,7 @@
         <img src="images/About/josh-williams2.jpg" alt="Josh Williams" width="72" height="72" loading="lazy">
         <div>
           <div class="name">Josh Williams</div>
-          <div class="role">Founder &amp; CEO, Cartelux</div>
+          <div class="role">Founder and Managing Director, Cartelux</div>
         </div>
       </figcaption>
     </figure>

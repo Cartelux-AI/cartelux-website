@@ -40,7 +40,7 @@ $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
   <meta property="og:image" content="<?php echo $e($seo_image); ?>">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Cartelux, the marketing platform for automotive brands and their dealer networks">
+  <meta property="og:image:alt" content="Cartelux, the AI demand engine for automotive networks">
   <meta property="og:locale" content="en_AU">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -59,7 +59,7 @@ $org = [
     'legalName'   => 'Cartelux Australia Pty Ltd',
     'url'         => $site_url . '/',
     'logo'        => $site_url . '/images/cartelux-logo.png',
-    'description' => 'Cartelux is an automated marketing and adtech platform for automotive OEMs, distributors and dealer groups. It lets brands create, localise, amplify and measure brand-compliant digital campaigns across their whole retail network. The Cartelux brand began in 2012 as a digital video agency; the Cartelux adtech platform launched in 2020.',
+    'description' => 'Cartelux is the AI demand engine for automotive networks. OEMs, national distributors and large dealer groups use Cartelux to run every dealer\'s local demand on one neutral platform, across digital channels including Google and Meta, with leads reported by dealer. Cartelux launched in 2020 and is the HyperLocal Area Marketing Platform (HLAMP).',
     'foundingDate' => '2020',
     'founder'     => ['@type' => 'Person', 'name' => 'Joshua Williams'],
     'identifier'  => [
@@ -68,9 +68,10 @@ $org = [
     ],
     'address'     => [
         '@type'           => 'PostalAddress',
-        'streetAddress'   => 'Level 2, 77 Esplanade',
+        'streetAddress'   => '2/77 Mooloolaba Esplanade',
         'addressLocality' => 'Mooloolaba',
         'addressRegion'   => 'QLD',
+        'postalCode'      => '4557',
         'addressCountry'  => 'AU',
     ],
     'sameAs' => [
