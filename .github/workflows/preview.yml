@@ -1,0 +1,29 @@
+name: Preview on Cloudflare Pages
+
+# Deploys any branch other than main to a Cloudflare Pages preview URL
+# (https://<branch>.cartelux-website.pages.dev). Production is untouched:
+# only deploy.yml, on main, publishes cartelux.ai.
+on:
+  push:
+    branches-ignore: [main]
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+
+      - name: Build static site
+        run: bash build.sh
+
+      - name: Deploy preview to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler pages deploy dist --project-name=cartelux-website --branch=${{ github.ref_name }}
