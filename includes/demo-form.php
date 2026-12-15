@@ -28,6 +28,7 @@
       </div>
 
       <div class="cf-turnstile" data-sitekey="0x4AAAAAAE7jrwvczx7bc8uZ"></div>
+      <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
       <button type="submit" class="demo-form-submit">
         <span class="demo-form-submit-label">SEND</span>

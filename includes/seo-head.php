@@ -21,6 +21,11 @@ $seo_path  = $seo['path'] ?? '/';
 $seo_url   = $site_url . $seo_path;
 $seo_image = $site_url . '/images/og-image.png';
 $seo_type  = $seo['type'] ?? 'website';
+$seo_locale = $seo['locale'] ?? 'en_AU';
+
+// Country versions of the home page. Each lists all the others so Google
+// shows the right one per country (x-default = everyone else).
+$hreflang_pages = ['/' => 'x-default', '/au' => 'en-AU', '/nz' => 'en-NZ'];
 
 $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 ?>
@@ -30,6 +35,9 @@ $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
   <meta name="robots" content="noindex, follow">
 <?php else: ?>
   <link rel="canonical" href="<?php echo $e($seo_url); ?>">
+<?php if (isset($hreflang_pages[$seo_path])): foreach ($hreflang_pages as $hl_path => $hl_lang): ?>
+  <link rel="alternate" hreflang="<?php echo $hl_lang; ?>" href="<?php echo $e($site_url . $hl_path); ?>">
+<?php endforeach; endif; ?>
 <?php endif; ?>
 
   <meta property="og:site_name" content="Cartelux">
@@ -41,7 +49,7 @@ $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Cartelux, the marketing platform for automotive brands and their dealer networks">
-  <meta property="og:locale" content="en_AU">
+  <meta property="og:locale" content="<?php echo $e($seo_locale); ?>">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Cartelux">

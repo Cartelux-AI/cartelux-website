@@ -1,12 +1,20 @@
+<?php
+// Optional per-page overrides (used by the /au and /nz pages).
+$hero = array_merge([
+  'eyebrow' => 'EMPOWER YOUR NETWORK',
+  'title'   => 'The adtech revolution in retail marketing is here',
+  'lede'    => 'Cartelux empowers automotive retailers to create and measure hyper-local, brand-compliant digital marketing campaigns in less than 60 seconds.',
+], $hero ?? []);
+?>
 <section class="hero">
- 
+
 
   <div class="wrap">
     <div class="hero-row">
       <div class="hero-copy">
-        <p class="eyebrow">EMPOWER YOUR NETWORK</p>
-        <h1>The adtech revolution in retail marketing is here</h1>
-        <p class="lede">Cartelux empowers automotive retailers to create and measure hyper-local, brand-compliant digital marketing campaigns in less than 60 seconds.</p>
+        <p class="eyebrow"><?php echo $hero['eyebrow']; ?></p>
+        <h1><?php echo $hero['title']; ?></h1>
+        <p class="lede"><?php echo $hero['lede']; ?></p>
 
         <div class="hero-cta">
           <a class="btn btn-light" href="/request-demo">REQUEST DEMO</a>
@@ -14,8 +22,8 @@
       </div>
 
       <div class="hero-media">
-        <video autoplay muted loop playsinline preload="auto" fetchpriority="high" aria-hidden="true" tabindex="-1">
-          <source src="images/cartelux_main_sm.mp4" type="video/mp4">
+        <video autoplay muted loop playsinline preload="metadata" poster="/images/hero-poster.webp" width="400" height="320" aria-hidden="true" tabindex="-1">
+          <source src="/images/cartelux_main_sm.mp4" type="video/mp4">
         </video>
       </div>
     </div>
@@ -49,13 +57,13 @@
     </div>
   </div>
 </div>
- 
+
   <div class="wrap">
-   
+
         <h2 class="pillars-lead">There&rsquo;s no one-size-fits-all approach to retail marketing &mdash; but Cartelux can ensure your global brand stays locally relevant</h2>
-   
+
     <div class="pillars">
-      
+
           <div class="pillar">
             <img class="pillar-icon" src="images/icon-pillar-reach.svg" alt="" aria-hidden="true" width="112" height="112" loading="lazy">
             <p><strong>Effective marketing across your network</strong> that compounds over time</p>
@@ -75,6 +83,3 @@
         </div>
     </div>
   </div>
-
-
-
