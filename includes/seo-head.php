@@ -25,7 +25,7 @@ $seo_locale = $seo['locale'] ?? 'en_AU';
 
 // Country versions of the home page. Each lists all the others so Google
 // shows the right one per country (x-default = everyone else).
-$hreflang_pages = ['/' => 'x-default', '/au' => 'en-AU', '/nz' => 'en-NZ'];
+$hreflang_pages = ['/' => 'x-default', '/au' => 'en-AU'];
 
 $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 ?>
