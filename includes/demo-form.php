@@ -51,6 +51,7 @@
 
       <p class="demo-form-consent">By submitting, you agree that Cartelux may contact you about this request. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAAE7jrwvczx7bc8uZ"></div>
+      <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
       <button type="submit" class="demo-form-submit">
         <span class="demo-form-submit-label">BOOK A DEMO</span>

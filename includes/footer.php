@@ -63,4 +63,4 @@
   </div>
 </footer>
 
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<?php /* Turnstile is loaded on demand: by js/main.js when the newsletter form is used, and directly by includes/demo-form.php on /request-demo. */ ?>

@@ -87,11 +87,41 @@
     var newsletterMessage = newsletterForm.querySelector('.newsletter-message');
     var newsletterTurnstile = newsletterForm.querySelector('.cf-turnstile');
 
+    // Load Turnstile only when someone starts using the newsletter form, so it
+    // doesn't slow down every page. On /request-demo the page loads it itself
+    // (implicit render covers both widgets), so we don't load it twice.
+    var turnstileRequested = false;
+    window.cxRenderNewsletterTurnstile = function () {
+      if (window.turnstile && newsletterTurnstile && !newsletterTurnstile.querySelector('iframe')) {
+        window.turnstile.render(newsletterTurnstile);
+      }
+    };
+    var loadNewsletterTurnstile = function () {
+      if (turnstileRequested) return;
+      turnstileRequested = true;
+      if (document.querySelector('script[src*="challenges.cloudflare.com/turnstile"]')) return;
+      var s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=cxRenderNewsletterTurnstile';
+      s.async = true;
+      document.head.appendChild(s);
+    };
+    newsletterForm.addEventListener('focusin', loadNewsletterTurnstile);
+    newsletterForm.addEventListener('pointerenter', loadNewsletterTurnstile);
+    newsletterForm.addEventListener('touchstart', loadNewsletterTurnstile, { passive: true });
+
     newsletterForm.addEventListener('submit', function (event) {
       event.preventDefault();
 
       var email = newsletterForm.email.value.trim();
       var turnstileField = newsletterForm.querySelector('[name="cf-turnstile-response"]');
+
+      if (!turnstileField || !turnstileField.value) {
+        loadNewsletterTurnstile();
+        newsletterMessage.hidden = false;
+        newsletterMessage.classList.remove('newsletter-message--error');
+        newsletterMessage.textContent = 'One moment, running a quick security check. Please press Sign up again in a second.';
+        return;
+      }
 
       newsletterButton.disabled = true;
       newsletterButton.textContent = 'SIGNING UP…';

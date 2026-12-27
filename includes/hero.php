@@ -1,12 +1,20 @@
+<?php
+// Optional per-page overrides (used by the /au page).
+$hero = array_merge([
+  'eyebrow' => 'THE AI DEMAND ENGINE FOR AUTOMOTIVE NETWORKS',
+  'title'   => 'Demand for every dealer.',
+  'lede'    => 'OEMs, national distributors and large dealer groups use Cartelux to run every dealer&rsquo;s local demand on one neutral platform. One brief in. Dealer-ready campaigns out across digital channels, including Google and Meta, live in days, with leads reported by dealer.',
+], $hero ?? []);
+?>
 <section class="hero">
- 
+
 
   <div class="wrap">
     <div class="hero-row">
       <div class="hero-copy">
-        <p class="eyebrow">THE AI DEMAND ENGINE FOR AUTOMOTIVE NETWORKS</p>
-        <h1>Demand for every dealer.</h1>
-        <p class="lede">OEMs, national distributors and large dealer groups use Cartelux to run every dealer&rsquo;s local demand on one neutral platform. One brief in. Dealer-ready campaigns out across digital channels, including Google and Meta, live in days, with leads reported by dealer.</p>
+        <p class="eyebrow"><?php echo $hero['eyebrow']; ?></p>
+        <h1><?php echo $hero['title']; ?></h1>
+        <p class="lede"><?php echo $hero['lede']; ?></p>
 
         <div class="hero-cta">
           <a class="btn btn-light" href="/request-demo">BOOK A DEMO</a>
@@ -15,8 +23,8 @@
       </div>
 
       <div class="hero-media">
-        <video autoplay muted loop playsinline preload="auto" fetchpriority="high" aria-hidden="true" tabindex="-1">
-          <source src="images/cartelux_main_sm.mp4" type="video/mp4">
+        <video autoplay muted loop playsinline preload="metadata" poster="/images/hero-poster.webp" width="400" height="320" aria-hidden="true" tabindex="-1">
+          <source src="/images/cartelux_main_sm.mp4" type="video/mp4">
         </video>
       </div>
     </div>
@@ -50,13 +58,13 @@
     </div>
   </div>
 </div>
- 
+
   <div class="wrap">
    
         <h2 class="pillars-lead">Brands set strategy globally, regionally and nationally. Demand is won or lost at every dealer.</h2>
    
     <div class="pillars">
-      
+
           <div class="pillar">
             <img class="pillar-icon" src="images/icon-pillar-reach.svg" alt="" aria-hidden="true" width="112" height="112" loading="lazy">
             <p><strong>One brief in.</strong> Your team sets the offer, creative and rules once, for the whole network.</p>
@@ -76,6 +84,3 @@
         </div>
     </div>
   </div>
-
-
-
