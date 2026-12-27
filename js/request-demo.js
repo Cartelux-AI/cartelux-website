@@ -4,7 +4,7 @@
   var form = document.getElementById('demo-form');
   if (!form) return;
 
-  // Translated messages on /fr and /de (set by lang/build.php).
+  // Translated messages (set by lang/build.php).
   var T = window.CX_I18N || {};
 
   var submitButton = form.querySelector('.demo-form-submit');

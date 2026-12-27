@@ -18,7 +18,7 @@ $seo       = $seo ?? [];
 $seo_title = $seo['title'] ?? 'Cartelux';
 $seo_desc  = $seo['description'] ?? '';
 $seo_path  = $seo['path'] ?? '/';
-// Language build (see lang/build.php): '' for English, otherwise 'fr' or 'de'.
+// Language build (see lang/build.php): '' for English, otherwise a code from lang/languages.php.
 $cx_lang   = getenv('CX_LANG') ?: '';
 if ($cx_lang !== '') {
     $cx_dict   = require __DIR__ . '/../lang/' . $cx_lang . '.php';
@@ -30,19 +30,18 @@ $seo_path  = $cx_lang === '' ? $seo_path : '/' . $cx_lang . rtrim($seo_path, '/'
 $seo_url   = $site_url . $seo_path;
 $seo_image = $site_url . '/images/og-image.png';
 $seo_type  = $seo['type'] ?? 'website';
-$seo_locale = ['fr' => 'fr_CH', 'de' => 'de_CH'][$cx_lang] ?? $seo['locale'] ?? 'en_AU';
+$cx_languages = require __DIR__ . '/../lang/languages.php';
+$seo_locale = $cx_lang !== '' ? $cx_languages[$cx_lang]['locale'] : ($seo['locale'] ?? 'en_AU');
 
 // Versions of the same page. Each lists all the others so Google shows the
 // right one per language (x-default = everyone else).
 $hreflang_pages = [];
 if (in_array($seo_base_path, ['/', '/au', '/solutions', '/request-demo'], true)) {
     $hl_base = $seo_base_path === '/au' ? '/' : $seo_base_path;
-    $hreflang_pages = [
-        'x-default' => $hl_base,
-        'en'        => $hl_base,
-        'fr'        => '/fr' . rtrim($hl_base, '/'),
-        'de'        => '/de' . rtrim($hl_base, '/'),
-    ];
+    $hreflang_pages = ['x-default' => $hl_base];
+    foreach (array_keys($cx_languages) as $code) {
+        $hreflang_pages[$code] = $code === 'en' ? $hl_base : '/' . $code . rtrim($hl_base, '/');
+    }
     if ($hl_base === '/') $hreflang_pages['en-AU'] = '/au';
 }
 
@@ -114,7 +113,7 @@ $graph = [$org, [
     'url'        => $site_url . '/',
     'name'       => 'Cartelux',
     'publisher'  => ['@id' => $site_url . '/#organization'],
-    'inLanguage' => ['en', 'fr', 'de'],
+    'inLanguage' => array_keys($cx_languages),
 ]];
 
 if ($seo_base_path === '/') {

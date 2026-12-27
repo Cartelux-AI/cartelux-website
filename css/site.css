@@ -18,6 +18,15 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+@font-face {
+  font-family: 'Noto Sans Thai';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/web/noto-sans-thai-var.woff2') format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+
 /* ============================================================
    Cartelux — design tokens
    ============================================================ */
@@ -56,6 +65,19 @@
   --container: 1240px;
   --shadow-soft: 0 1px 2px rgba(16, 24, 40, 0.04), 0 12px 32px rgba(16, 24, 40, 0.06);
 }
+
+/* Thai and Japanese: brand fonts for Latin text, a readable font for the rest */
+:root:lang(th) {
+  --font-head: 'Sora', 'Noto Sans Thai', 'Leelawadee UI', 'Thonburi', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Thai', 'Leelawadee UI', 'Thonburi', sans-serif;
+}
+:root:lang(ja) {
+  --font-head: 'Sora', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+}
+:lang(th) h1, :lang(th) h2, :lang(th) h3 { line-height: 1.4; letter-spacing: 0; }
+.nb { display: inline-block; }
+:lang(ja) h1, :lang(ja) h2, :lang(ja) h3 { line-height: 1.35; letter-spacing: 0; word-break: auto-phrase; }
 
 /* ============================================================
    Reset & base
@@ -250,7 +272,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .main-nav { display: flex; align-items: center; gap: var(--space-7); }
 
-.main-nav ul { display: flex; gap: var(--space-6); }
+.main-nav > ul { display: flex; gap: var(--space-6); }
 
 .main-nav a {
   font-size: 0.95rem;
@@ -273,9 +295,44 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-login span { transition: transform 0.15s ease; }
 .nav-login:hover span { transform: translateX(3px); }
 
-.lang-switch { display: flex; gap: var(--space-3); margin-left: calc(-1 * var(--space-4)); }
-.main-nav .lang-switch a { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em; }
-.main-nav .lang-switch a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.lang-switch { position: relative; margin-left: calc(-1 * var(--space-4)); }
+.lang-switch summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-2) 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+.lang-switch[open] summary::after { transform: translateY(1px) rotate(225deg); }
+.main-nav .lang-switch ul {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: block;
+  min-width: 150px;
+  padding: var(--space-2) 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.12);
+}
+.main-nav .lang-switch li a { display: block; padding: 8px 16px; font-size: 0.9rem; }
+.main-nav .lang-switch li a:hover { background: var(--bg-alt); }
+.main-nav .lang-switch a[aria-current] { color: var(--ink); font-weight: 600; }
 
 .nav-toggle {
   display: none;
@@ -860,15 +917,17 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 @media (max-width: 640px) {
-  .footer-top { grid-template-columns: 1fr; }
-  .footer-nav-columns { gap: var(--space-6); }
+  .footer-top, .footer-top:has(.footer-newsletter) { grid-template-columns: 1fr; }
+  .footer-nav-columns { gap: var(--space-5); }
+  .footer-nav-columns ul { flex: 1 1 auto; min-width: 0; }
+  .footer-nav-columns a { overflow-wrap: break-word; hyphens: auto; }
 }
 
 /* ============================================================
    Responsive
    ============================================================ */
 @media (max-width: 1200px) {
-  .main-nav, .main-nav ul { gap: var(--space-5); }
+  .main-nav, .main-nav > ul { gap: var(--space-5); }
   .main-nav a, .nav-login { font-size: 0.9rem; }
   .nav-login { padding-left: var(--space-5); }
   .lang-switch { margin-left: 0; }
@@ -877,7 +936,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Menu button on tablets and phones */
 @media (max-width: 1020px) {
-  .main-nav ul, .main-nav .nav-login, .main-nav .lang-switch { display: none; }
+  .main-nav > ul, .main-nav .nav-login, .main-nav .lang-switch { display: none; }
   .nav-toggle { display: inline-flex; }
 
   .site-header.is-open .main-nav {
@@ -893,7 +952,7 @@ ul { margin: 0; padding: 0; list-style: none; }
     padding: var(--space-5);
     gap: var(--space-5);
   }
-  .site-header.is-open .main-nav ul {
+  .site-header.is-open .main-nav > ul {
     display: flex;
     flex-direction: column;
     gap: var(--space-4);
@@ -903,7 +962,9 @@ ul { margin: 0; padding: 0; list-style: none; }
     padding-left: 0;
     border-left: none;
   }
-  .site-header.is-open .main-nav .lang-switch { display: flex; margin-left: 0; gap: var(--space-5); }
+  .site-header.is-open .main-nav .lang-switch { display: block; margin-left: 0; }
+  .site-header.is-open .main-nav .lang-switch ul { position: static; border: none; box-shadow: none; padding: 0; }
+  .site-header.is-open .main-nav .lang-switch li a { padding: 8px 0; }
 }
 
 @media (max-width: 860px) {

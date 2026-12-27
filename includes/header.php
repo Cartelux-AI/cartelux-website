@@ -1,11 +1,10 @@
 <?php
-// Language switcher. Pages without a translation link to the /fr and /de home pages.
+// Language menu. Pages without a translation link to that language's home page.
 $cx_lang = getenv('CX_LANG') ?: '';
+$cx_current = $cx_lang ?: 'en';
 $cx_path = $seo_base_path ?? '/';
 $cx_has_translation = in_array($cx_path, ['/', '/solutions', '/request-demo'], true);
-$cx_tail = $cx_has_translation ? rtrim($cx_path, '/') : '';
-$cx_links = ['en' => $cx_has_translation ? $cx_path : '/', 'fr' => '/fr' . $cx_tail, 'de' => '/de' . $cx_tail];
-$cx_names = ['en' => 'English', 'fr' => 'Français', 'de' => 'Deutsch'];
+$cx_languages = require __DIR__ . '/../lang/languages.php';
 ?>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="site-header">
@@ -26,11 +25,17 @@ $cx_names = ['en' => 'English', 'fr' => 'Français', 'de' => 'Deutsch'];
         <li><a href="/request-demo">Book a Demo</a></li>
       </ul>
       <a class="nav-login" href="https://app.cartelux.com/account/auth/login">Login <span aria-hidden="true">&rarr;</span></a>
-      <div class="lang-switch" translate="no" role="group" aria-label="Language">
-<?php foreach ($cx_links as $code => $href): ?>
-        <a href="<?php echo $href; ?>" hreflang="<?php echo $code; ?>" lang="<?php echo $code; ?>" title="<?php echo $cx_names[$code]; ?>"<?php echo $code === ($cx_lang ?: 'en') ? ' aria-current="true"' : ''; ?>><?php echo strtoupper($code); ?></a>
+      <details class="lang-switch" translate="no">
+        <summary aria-label="Language"><?php echo $cx_languages[$cx_current]['name']; ?></summary>
+        <ul>
+<?php foreach ($cx_languages as $code => $language):
+        $cx_href = $code === 'en'
+            ? ($cx_has_translation ? $cx_path : '/')
+            : '/' . $code . ($cx_has_translation ? rtrim($cx_path, '/') : ''); ?>
+          <li><a href="<?php echo $cx_href; ?>" hreflang="<?php echo $code; ?>" lang="<?php echo $code; ?>"<?php echo $code === $cx_current ? ' aria-current="true"' : ''; ?>><?php echo $language['name']; ?></a></li>
 <?php endforeach; ?>
-      </div>
+        </ul>
+      </details>
     </nav>
 
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">

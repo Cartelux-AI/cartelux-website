@@ -8,7 +8,7 @@ for page in *.php; do
   php "$page" > "dist/${page%.php}.html"
 done
 
-# French and German versions of the home, solutions and demo pages
+# Translated versions of the home, solutions and demo pages
 php lang/build.php
 
 cp -r css js images fonts dist/

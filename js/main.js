@@ -1,5 +1,5 @@
 (function () {
-  // Translated messages on /fr and /de (set by lang/build.php).
+  // Translated messages (set by lang/build.php).
   var T = window.CX_I18N || {};
   var header = document.getElementById('site-header');
   var toggle = document.getElementById('nav-toggle');
@@ -166,6 +166,17 @@
           newsletterMessage.textContent = T.newsError || (err && err.message) || 'Something went wrong. Please try again.';
           if (window.turnstile && newsletterTurnstile) window.turnstile.reset(newsletterTurnstile);
         });
+    });
+  }
+
+  // Close the language menu on a click elsewhere or Escape
+  var langMenu = document.querySelector('.lang-switch');
+  if (langMenu) {
+    document.addEventListener('click', function (e) {
+      if (!langMenu.contains(e.target)) langMenu.open = false;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') langMenu.open = false;
     });
   }
 })();

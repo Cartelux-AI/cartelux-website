@@ -1,29 +1,32 @@
 <?php
 /**
- * Builds the French and German pages from the English templates.
+ * Builds the translated pages from the English templates.
  *
- *   index.php        -> dist/fr.html, dist/de.html
+ *   index.php        -> dist/fr.html, dist/de.html, ...
  *   solutions.php    -> dist/fr/solutions.html, ...
  *   request-demo.php -> dist/fr/request-demo.html, ...
  *
- * Copy lives in lang/fr.php and lang/de.php, keyed by the English text. If a
+ * Languages are listed in lang/languages.php. Copy lives in lang/<code>.php,
+ * keyed by the English text. If a
  * template gains or changes a line that has no translation, the build stops and
  * lists it, so an English line can't slip onto a translated page.
  * Customer quotes stay in English, marked lang="en".
  */
 
-const LANGS = ['fr', 'de'];
 const PAGES = ['index' => '/', 'solutions' => '/solutions', 'request-demo' => '/request-demo'];
-const SKIP_TEXT = ['Cartelux', '→', 'Cartelux Australia Pty Ltd', '2/77 Mooloolaba Esplanade,', 'Mooloolaba QLD 4557, Australia', 'SI', 'EN', 'FR', 'DE', 'English', 'Français', 'Deutsch'];
+const SKIP_TEXT = ['Cartelux', '→', 'Cartelux Australia Pty Ltd', '2/77 Mooloolaba Esplanade,', 'Mooloolaba QLD 4557, Australia', 'SI'];
 const TEXT_ATTRS = ['alt', 'aria-label', 'placeholder', 'title', 'content'];
+
+const THAI_WORDS = ['ดีลเลอร์', 'ดีมานด์', 'แคมเปญ', 'แพลตฟอร์ม', 'แบรนด์', 'เอเจนซี', 'เครือข่าย', 'บรีฟ', 'ดิสเพลย์', 'โชว์รูม', 'ออนไลน์', 'ดิจิทัล'];
 
 function norm(string $s): string {
     return trim(preg_replace('/\s+/u', ' ', html_entity_decode($s, ENT_QUOTES | ENT_HTML5, 'UTF-8')));
 }
 
 function translate(string $raw, array $dict, array $done, array &$missing): string {
+    global $skipText;
     $key = norm($raw);
-    if ($key === '' || !preg_match('/\p{L}/u', $key) && !isset($dict[$key]) || in_array($key, SKIP_TEXT, true)) return $raw;
+    if ($key === '' || !preg_match('/\p{L}/u', $key) && !isset($dict[$key]) || in_array($key, $skipText, true)) return $raw;
     $out = $dict[$key] ?? null;
     if ($out === null && preg_match('/^Testimonial (\d+) of 7$/', $key, $m)) $out = sprintf($dict['Testimonial %d of 7'], $m[1]);
     if ($out === null && preg_match('/^© (\d{4}) (.+)$/u', $key, $m) && isset($dict[$m[2]])) $out = "© $m[1] " . $dict[$m[2]];
@@ -36,8 +39,10 @@ function translate(string $raw, array $dict, array $done, array &$missing): stri
     return $lead[0] . htmlspecialchars($out, ENT_QUOTES, 'UTF-8') . $trail[0];
 }
 
+$languages = require __DIR__ . '/languages.php';
+$skipText = array_merge(SKIP_TEXT, array_column($languages, 'name'));
 $failed = false;
-foreach (LANGS as $lang) {
+foreach (array_diff(array_keys($languages), ['en']) as $lang) {
     $dict = require __DIR__ . "/$lang.php";
     $js = $dict['js'];
     unset($dict['js']);
@@ -51,7 +56,13 @@ foreach (LANGS as $lang) {
 
         foreach (preg_split('/(<!--.*?-->|<[^>]+>)/s', $html, -1, PREG_SPLIT_DELIM_CAPTURE) as $i => $part) {
             if ($i % 2 === 0) {                                   // text
-                $out .= $skip ? $part : translate($part, $dict, $done, $missing);
+                $text = $skip ? $part : translate($part, $dict, $done, $missing);
+                // Browsers split Thai loanwords mid-word at line ends, so keep them whole.
+                if ($lang === 'th' && !$skip && !preg_match('/<(title|option)\b[^>]*>$/', $out)) {
+                    $text = preg_replace('/(' . implode('|', THAI_WORDS) . ')/u', '<span class="nb">$1</span>', $text, -1, $n);
+                    if ($n) $text = "<span>$text</span>";       // one item inside flex layouts
+                }
+                $out .= $text;
                 continue;
             }
             if ($skip) {
