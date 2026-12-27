@@ -118,4 +118,15 @@ foreach (array_diff(array_keys($languages), ['en']) as $lang) {
         file_put_contents($target, $out);
     }
 }
+
+// Translated pages in the sitemap (build.sh copies the English sitemap first).
+$urls = '';
+foreach (array_diff(array_keys($languages), ['en']) as $lang) {
+    foreach (PAGES as $path) {
+        $urls .= "  <url>\n    <loc>https://cartelux.ai/$lang" . rtrim($path, '/') . "</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n";
+    }
+}
+$sitemap = __DIR__ . '/../dist/sitemap.xml';
+file_put_contents($sitemap, str_replace('</urlset>', $urls . '</urlset>', file_get_contents($sitemap)));
+
 exit($failed ? 1 : 0);

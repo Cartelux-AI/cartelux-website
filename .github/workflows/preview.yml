@@ -20,6 +20,8 @@ jobs:
           php-version: '8.4'
 
       - name: Build static site
+        env:
+          CX_PREVIEW: '1'   # show languages still waiting for approval
         run: bash build.sh
 
       - name: Deploy preview to Cloudflare Pages

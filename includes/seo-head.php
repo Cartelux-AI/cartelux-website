@@ -43,6 +43,7 @@ if (in_array($seo_base_path, ['/', '/au', '/solutions', '/request-demo'], true))
         $hreflang_pages[$code] = $code === 'en' ? $hl_base : '/' . $code . rtrim($hl_base, '/');
     }
     if ($hl_base === '/') $hreflang_pages['en-AU'] = '/au';
+    if (count($hreflang_pages) < 3) $hreflang_pages = [];   // one version only
 }
 
 $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');

@@ -25,6 +25,7 @@ $cx_languages = require __DIR__ . '/../lang/languages.php';
         <li><a href="/request-demo">Book a Demo</a></li>
       </ul>
       <a class="nav-login" href="https://app.cartelux.com/account/auth/login">Login <span aria-hidden="true">&rarr;</span></a>
+<?php if (count($cx_languages) > 1): ?>
       <details class="lang-switch" translate="no">
         <summary aria-label="Language"><?php echo $cx_languages[$cx_current]['name']; ?></summary>
         <ul>
@@ -36,6 +37,7 @@ $cx_languages = require __DIR__ . '/../lang/languages.php';
 <?php endforeach; ?>
         </ul>
       </details>
+<?php endif; ?>
     </nav>
 
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
