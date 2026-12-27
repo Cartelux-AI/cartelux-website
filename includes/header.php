@@ -26,7 +26,7 @@ $cx_names = ['en' => 'English', 'fr' => 'Français', 'de' => 'Deutsch'];
         <li><a href="/request-demo">Book a Demo</a></li>
       </ul>
       <a class="nav-login" href="https://app.cartelux.com/account/auth/login">Login <span aria-hidden="true">&rarr;</span></a>
-      <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" translate="no" role="group" aria-label="Language">
 <?php foreach ($cx_links as $code => $href): ?>
         <a href="<?php echo $href; ?>" hreflang="<?php echo $code; ?>" lang="<?php echo $code; ?>" title="<?php echo $cx_names[$code]; ?>"<?php echo $code === ($cx_lang ?: 'en') ? ' aria-current="true"' : ''; ?>><?php echo strtoupper($code); ?></a>
 <?php endforeach; ?>
