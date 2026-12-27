@@ -1,31 +1,31 @@
 # Cartelux
 
-> Cartelux is an automated marketing and adtech platform for automotive OEMs, distributors and dealer groups. Brands upload their creative, video and display assets once; every dealer in the network can then personalise, localise and publish brand-compliant digital campaigns in about 60 seconds, with performance visible across the whole network.
+> Cartelux is the AI demand engine for automotive networks. OEMs, national distributors and large dealer groups use Cartelux to run every dealer's local demand on one neutral platform: one brief in, dealer-ready campaigns out across digital channels, including Google and Meta, live in days, with leads reported by dealer.
 
-The Cartelux brand was started in 2012 by Joshua Williams as a digital video agency. MINI Australia became the first client of its adtech software in late 2019, and the Cartelux adtech platform launched in 2020. The company, Cartelux Australia Pty Ltd (ABN 88 624 773 422), is headquartered in Mooloolaba, Queensland, Australia. The platform is media-channel agnostic: it automates media buying, integrations, asset localisation and approvals so campaigns can run across channels from one place. Automotive brands that have used Cartelux include Ford, Renault, MINI, BMW, Kia, Toyota, Honda, Nissan and Aston Martin.
+Cartelux launched in 2020 to solve one problem for automotive networks: demand at every dealer. Brands set strategy globally, regionally and nationally, but demand is won or lost at each dealer; Cartelux connects every level. It has delivered thousands of campaigns for the national dealer networks of the world's leading and challenger brands, across 14 countries. Cartelux is the HyperLocal Area Marketing Platform (HLAMP). The company, Cartelux Australia Pty Ltd (ABN 88 624 773 422), is headquartered in Mooloolaba, Queensland, Australia. The platform is media-channel agnostic.
 
 ## Who it is for
 
-- Automotive OEMs and national sales companies that need consistent, on-brand marketing across their dealer network
-- Distributors and large dealer groups that want local campaigns without agency rework for every location
-- Network and retail marketing teams who need visibility of campaign performance across every dealer
+- Automotive OEMs and national distributors that need demand at every dealer, live in days, with leads by dealer
+- Large dealer groups that need demand for every rooftop and every brand they sell, on one neutral platform
+- Marketing teams who deliver network-wide demand on brand, with results by dealer
 
-## What it does
+## How it works
 
-- Central source of truth for creative, video and display assets, shared with the retail network
-- Localisation and personalisation of assets for each dealer and campaign: product, aftersales and financial services
-- Omnichannel publishing with automated media buying and approvals
-- Network-wide analytics and reporting
+- One brief in: the offer, creative and brand rules are set once for the whole network
+- Every dealer goes live: each campaign is localised for each dealer's area, stock and offers, built in 60 seconds and live in market in days
+- Leads by dealer: every lead is reported by dealer, so head office sees where demand lands
+- The whole chain: channel, delivery, dealer and offer in one view
 
 ## Pages
 
-- [Home](https://cartelux.ai/): overview of the platform
-- [Solutions](https://cartelux.ai/solutions): how the platform works, with customer examples
-- [About](https://cartelux.ai/about): company history and management team
-- [Press](https://cartelux.ai/press): news coverage and announcements
-- [Investors](https://cartelux.ai/investors): investor information
-- [Careers](https://cartelux.ai/careers): open roles
-- [Request a demo](https://cartelux.ai/request-demo): book a walkthrough with the team
+- [Home](https://cartelux.ai/): overview
+- [Solutions](https://cartelux.ai/solutions): how it works, with customer examples
+- [About](https://cartelux.ai/about): our story and management team
+- [Newsroom](https://cartelux.ai/press): news, media kit and press contact
+- [Investors](https://cartelux.ai/investors): investor information and governance
+- [Careers](https://cartelux.ai/careers): working at Cartelux
+- [Book a demo](https://cartelux.ai/request-demo): see Cartelux on your network
 
 ## Contact
 

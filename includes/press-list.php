@@ -1,7 +1,20 @@
 <section class="section press-list">
   <div class="wrap">
-    <p class="press-note">Each headline links to the original publication, opening in a new tab.</p>
 
+    <div class="press-latest">
+      <h2 class="heading-accent">Latest</h2>
+      <p>New announcements will appear here first, newest at the top.</p>
+    </div>
+
+    <div class="media-kit">
+      <h2 class="heading-accent">Media kit</h2>
+      <p><strong>About Cartelux.</strong> Cartelux is the AI demand engine for automotive networks. OEMs, national distributors and large dealer groups use Cartelux to run every dealer&rsquo;s local demand on one neutral platform, with dealer-ready campaigns across digital channels, including Google and Meta, live in days and leads reported by dealer. Cartelux has delivered thousands of campaigns across 14 countries. It is the HyperLocal Area Marketing Platform (HLAMP).</p>
+      <p>Press enquiries: <a class="link-arrow" href="mailto:marketing@cartelux.ai?subject=Press%20enquiry">marketing@cartelux.ai</a></p>
+    </div>
+
+    <details class="press-archive">
+      <summary>Archive: coverage from 2019 to 2023</summary>
+    <p class="press-note">Each headline links to the original publication, opening in a new tab.</p>
     <div class="press-year">
       <div class="press-year-marker"><span>2023</span></div>
       <ul class="press-items">
@@ -214,5 +227,6 @@
       </ul>
     </div>
 
+  </details>
   </div>
 </section>

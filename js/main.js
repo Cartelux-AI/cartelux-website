@@ -1,4 +1,6 @@
 (function () {
+  // Translated messages (set by lang/build.php).
+  var T = window.CX_I18N || {};
   var header = document.getElementById('site-header');
   var toggle = document.getElementById('nav-toggle');
 
@@ -119,12 +121,12 @@
         loadNewsletterTurnstile();
         newsletterMessage.hidden = false;
         newsletterMessage.classList.remove('newsletter-message--error');
-        newsletterMessage.textContent = 'One moment, running a quick security check. Please press Sign up again in a second.';
+        newsletterMessage.textContent = T.newsCheck || 'One moment, running a quick security check. Please press Sign up again in a second.';
         return;
       }
 
       newsletterButton.disabled = true;
-      newsletterButton.textContent = 'SIGNING UP…';
+      newsletterButton.textContent = T.signingUp || 'SIGNING UP…';
       newsletterMessage.hidden = true;
 
       var newsletterController = new AbortController();
@@ -149,21 +151,32 @@
 
             newsletterForm.reset();
             newsletterButton.disabled = false;
-            newsletterButton.textContent = 'SIGN UP';
+            newsletterButton.textContent = T.signUp || 'SIGN UP';
             newsletterMessage.hidden = false;
             newsletterMessage.classList.remove('newsletter-message--error');
-            newsletterMessage.textContent = "Thanks! You're on the list.";
+            newsletterMessage.textContent = T.newsThanks || "Thanks! You're on the list.";
           });
         })
         .catch(function (err) {
           clearTimeout(newsletterTimeout);
           newsletterButton.disabled = false;
-          newsletterButton.textContent = 'SIGN UP';
+          newsletterButton.textContent = T.signUp || 'SIGN UP';
           newsletterMessage.hidden = false;
           newsletterMessage.classList.add('newsletter-message--error');
-          newsletterMessage.textContent = (err && err.message) || 'Something went wrong. Please try again.';
+          newsletterMessage.textContent = T.newsError || (err && err.message) || 'Something went wrong. Please try again.';
           if (window.turnstile && newsletterTurnstile) window.turnstile.reset(newsletterTurnstile);
         });
+    });
+  }
+
+  // Close the language menu on a click elsewhere or Escape
+  var langMenu = document.querySelector('.lang-switch');
+  if (langMenu) {
+    document.addEventListener('click', function (e) {
+      if (!langMenu.contains(e.target)) langMenu.open = false;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') langMenu.open = false;
     });
   }
 })();

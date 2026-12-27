@@ -74,6 +74,10 @@ export default {
     const lastName = (data.lastName || '').trim();
     const companyEmail = (data.companyEmail || '').trim();
     const phone = (data.phone || '').trim();
+    const company = (data.company || '').trim();
+    const role = (data.role || '').trim();
+    const networkSize = (data.networkSize || '').trim();
+    const country = (data.country || '').trim();
     const turnstileToken = (data.turnstileToken || '').trim();
 
     if (!firstName || !lastName || !isValidEmail(companyEmail)) {
@@ -92,6 +96,10 @@ export default {
       `Last name: ${lastName}`,
       `Company email: ${companyEmail}`,
       `Phone: ${phone || 'Not provided'}`,
+      `Company: ${company || 'Not provided'}`,
+      `Role: ${role || 'Not provided'}`,
+      `Network size: ${networkSize || 'Not provided'}`,
+      `Country: ${country || 'Not provided'}`,
     ].join('\n');
 
     const html = [
@@ -100,6 +108,10 @@ export default {
       `<p><strong>Last name:</strong> ${escapeHtml(lastName)}</p>`,
       `<p><strong>Company email:</strong> ${escapeHtml(companyEmail)}</p>`,
       `<p><strong>Phone:</strong> ${escapeHtml(phone) || 'Not provided'}</p>`,
+      `<p><strong>Company:</strong> ${escapeHtml(company) || 'Not provided'}</p>`,
+      `<p><strong>Role:</strong> ${escapeHtml(role) || 'Not provided'}</p>`,
+      `<p><strong>Network size:</strong> ${escapeHtml(networkSize) || 'Not provided'}</p>`,
+      `<p><strong>Country:</strong> ${escapeHtml(country) || 'Not provided'}</p>`,
     ].join('');
 
     try {

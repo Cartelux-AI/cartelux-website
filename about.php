@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php
   $seo = [
-    'title' => 'About Cartelux | Our Story and Management Team',
-    'description' => 'Cartelux began in 2012 as a video agency and launched its adtech platform in 2020, helping global automotive brands stay locally relevant. Meet the team.',
+    'title' => 'About Cartelux | The AI demand engine for automotive networks',
+    'description' => 'Cartelux launched in 2020 to solve one problem for automotive networks: demand at every dealer. It now runs local demand in 14 countries. Meet the team.',
     'path' => '/about',
   ];
   include __DIR__ . '/includes/seo-head.php';

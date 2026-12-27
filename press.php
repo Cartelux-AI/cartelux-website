@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php
   $seo = [
-    'title' => 'Press and News | Cartelux',
-    'description' => 'The latest Cartelux news and announcements, including partnerships with automotive brands such as Ford, Renault, MINI and Kia.',
+    'title' => 'Newsroom | Cartelux',
+    'description' => 'News and announcements from Cartelux, the AI demand engine for automotive networks, plus the media kit and press contact.',
     'path' => '/press',
   ];
   include __DIR__ . '/includes/seo-head.php';

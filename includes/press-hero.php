@@ -1,7 +1,7 @@
 <section class="press-hero" style="background-image: url('images/press/press_hero.jpg');">
   <div class="wrap">
-    <p class="eyebrow eyebrow--light">PRESS</p>
-    <h1>Stay up to date</h1>
-    <p class="lede">Cartelux in the news &mdash; announcements, appointments and partnerships as we&rsquo;ve grown from a Mooloolaba start-up into a global adtech platform.</p>
+    <p class="eyebrow eyebrow--light">NEWSROOM</p>
+    <h1>News from Cartelux</h1>
+    <p class="lede">News and announcements from Cartelux, the AI demand engine for automotive networks.</p>
   </div>
 </section>

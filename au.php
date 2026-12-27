@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php
   $seo = [
-    'title' => 'Cartelux Australia | Dealer Network Marketing for Automotive Brands',
-    'description' => 'Cartelux is an Australian adtech platform that helps automotive OEMs, distributors and dealer groups launch and measure hyper-local, brand-compliant campaigns across every dealership in their network.',
+    'title' => 'Cartelux Australia | The AI demand engine for automotive networks',
+    'description' => 'Australian OEMs, national distributors and large dealer groups use Cartelux to run every dealer\'s local demand on one neutral platform, live in days, with leads reported by dealer.',
     'path' => '/au',
     'locale' => 'en_AU',
   ];
@@ -28,8 +28,8 @@
     <?php
     $hero = [
       'eyebrow' => 'CARTELUX AUSTRALIA',
-      'title'   => 'Dealer network marketing, built in Australia',
-      'lede'    => 'Cartelux helps Australian OEMs, distributors and dealer groups create and measure hyper-local, brand-compliant digital campaigns for every dealership in their network, in less than 60 seconds.',
+      'title'   => 'Demand for every dealer.',
+      'lede'    => 'Australian OEMs, national distributors and large dealer groups use Cartelux to run every dealer&rsquo;s local demand on one neutral platform. One brief in. Dealer-ready campaigns out across digital channels, including Google and Meta, live in days, with leads reported by dealer.',
     ];
     include __DIR__ . '/includes/hero.php';
     ?>

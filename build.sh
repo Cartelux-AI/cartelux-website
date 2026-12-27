@@ -11,3 +11,6 @@ done
 cp -r css js images fonts dist/
 cp robots.txt sitemap.xml llms.txt favicon.ico _headers dist/
 cp .htaccess dist/ 2>/dev/null || true
+
+# Translated versions of the home, solutions and demo pages
+php lang/build.php

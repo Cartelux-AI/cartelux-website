@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <?php
   $seo = [
-    'title' => 'Request a Demo | Cartelux Dealer Marketing Platform',
-    'description' => 'Book a walkthrough of the Cartelux platform and see how your dealer network can launch brand-compliant local campaigns in under 60 seconds.',
+    'title' => 'Book a demo | Cartelux',
+    'description' => 'See how Cartelux puts every dealer in your network live across digital channels, including Google and Meta, in days, with leads reported by dealer.',
     'path' => '/request-demo',
   ];
   include __DIR__ . '/includes/seo-head.php';

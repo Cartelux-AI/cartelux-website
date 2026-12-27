@@ -1,9 +1,9 @@
 <?php
-// Optional per-page overrides (used by the /au and /nz pages).
+// Optional per-page overrides (used by the /au page).
 $hero = array_merge([
-  'eyebrow' => 'EMPOWER YOUR NETWORK',
-  'title'   => 'The adtech revolution in retail marketing is here',
-  'lede'    => 'Cartelux empowers automotive retailers to create and measure hyper-local, brand-compliant digital marketing campaigns in less than 60 seconds.',
+  'eyebrow' => 'THE AI DEMAND ENGINE FOR AUTOMOTIVE NETWORKS',
+  'title'   => 'Demand for every dealer.',
+  'lede'    => 'OEMs, national distributors and large dealer groups use Cartelux to run every dealer&rsquo;s local demand on one neutral platform. One brief in. Dealer-ready campaigns out across digital channels, including Google and Meta, live in days, with leads reported by dealer.',
 ], $hero ?? []);
 ?>
 <section class="hero">
@@ -17,7 +17,8 @@ $hero = array_merge([
         <p class="lede"><?php echo $hero['lede']; ?></p>
 
         <div class="hero-cta">
-          <a class="btn btn-light" href="/request-demo">REQUEST DEMO</a>
+          <a class="btn btn-light" href="/request-demo">BOOK A DEMO</a>
+          <a class="btn btn-ghost-light" href="/solutions">SEE HOW IT WORKS</a>
         </div>
       </div>
 
@@ -59,26 +60,26 @@ $hero = array_merge([
 </div>
 
   <div class="wrap">
-
-        <h2 class="pillars-lead">There&rsquo;s no one-size-fits-all approach to retail marketing &mdash; but Cartelux can ensure your global brand stays locally relevant</h2>
-
+   
+        <h2 class="pillars-lead">Brands set strategy globally, regionally and nationally. Demand is won or lost at every dealer.</h2>
+   
     <div class="pillars">
 
           <div class="pillar">
             <img class="pillar-icon" src="images/icon-pillar-reach.svg" alt="" aria-hidden="true" width="112" height="112" loading="lazy">
-            <p><strong>Effective marketing across your network</strong> that compounds over time</p>
+            <p><strong>One brief in.</strong> Your team sets the offer, creative and rules once, for the whole network.</p>
           </div>
           <div class="pillar">
             <img class="pillar-icon" src="images/icon-pillar-efficiency.svg" alt="" aria-hidden="true" width="112" height="112" loading="lazy">
-            <p><strong>Simplified retail marketing processes</strong> saving time and money</p>
+            <p><strong>Every dealer goes live.</strong> Each campaign is localised for each dealer, on brand, and in market in days.</p>
           </div>
           <div class="pillar">
             <img class="pillar-icon" src="images/icon-pillar-scale.svg" alt="" aria-hidden="true" width="112" height="112" loading="lazy">
-            <p><strong>Effortless scaling of digital marketing campaigns</strong> from global to hyper-local</p>
+            <p><strong>Leads by dealer.</strong> Every lead is reported by dealer, so you see where demand lands.</p>
           </div>
           <div class="pillar">
             <img class="pillar-icon" src="images/icon-pillar-analytics.svg" alt="" aria-hidden="true" width="112" height="112" loading="lazy">
-            <p><strong>Powerful analytics to ensure network-performance</strong> transparency</p>
+            <p><strong>The whole chain.</strong> Channel, delivery, dealer and offer, in one view no single dealer, agency or ad platform has.</p>
           </div>
         </div>
     </div>

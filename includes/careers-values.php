@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2 class="heading-accent">Our values</h2>
-      <p class="lede">Cartelux is an adtech platform delivering unique solutions to the world&rsquo;s most innovative companies. As we grow, we&rsquo;re looking for passionate, talented and resilient people to help us deliver value to our clients, partners and each other. We&rsquo;re a borderless, limitless company that lives and breathes six values.</p>
+      <p class="lede">Cartelux is the AI demand engine for automotive networks. When we hire, we look for passionate, talented and resilient people who deliver for our clients, partners and each other. We&rsquo;re a borderless, limitless company that lives and breathes six values.</p>
     </div>
 
     <div class="values-grid">
