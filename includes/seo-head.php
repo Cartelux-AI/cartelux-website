@@ -18,14 +18,33 @@ $seo       = $seo ?? [];
 $seo_title = $seo['title'] ?? 'Cartelux';
 $seo_desc  = $seo['description'] ?? '';
 $seo_path  = $seo['path'] ?? '/';
+// Language build (see lang/build.php): '' for English, otherwise 'fr' or 'de'.
+$cx_lang   = getenv('CX_LANG') ?: '';
+if ($cx_lang !== '') {
+    $cx_dict   = require __DIR__ . '/../lang/' . $cx_lang . '.php';
+    $seo_title = $cx_dict[$seo_title] ?? $seo_title;
+    $seo_desc  = $cx_dict[$seo_desc] ?? $seo_desc;
+}
+$seo_base_path = $seo_path;
+$seo_path  = $cx_lang === '' ? $seo_path : '/' . $cx_lang . rtrim($seo_path, '/');
 $seo_url   = $site_url . $seo_path;
 $seo_image = $site_url . '/images/og-image.png';
 $seo_type  = $seo['type'] ?? 'website';
-$seo_locale = $seo['locale'] ?? 'en_AU';
+$seo_locale = ['fr' => 'fr_CH', 'de' => 'de_CH'][$cx_lang] ?? $seo['locale'] ?? 'en_AU';
 
-// Country versions of the home page. Each lists all the others so Google
-// shows the right one per country (x-default = everyone else).
-$hreflang_pages = ['/' => 'x-default', '/au' => 'en-AU'];
+// Versions of the same page. Each lists all the others so Google shows the
+// right one per language (x-default = everyone else).
+$hreflang_pages = [];
+if (in_array($seo_base_path, ['/', '/au', '/solutions', '/request-demo'], true)) {
+    $hl_base = $seo_base_path === '/au' ? '/' : $seo_base_path;
+    $hreflang_pages = [
+        'x-default' => $hl_base,
+        'en'        => $hl_base,
+        'fr'        => '/fr' . rtrim($hl_base, '/'),
+        'de'        => '/de' . rtrim($hl_base, '/'),
+    ];
+    if ($hl_base === '/') $hreflang_pages['en-AU'] = '/au';
+}
 
 $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 ?>
@@ -35,9 +54,9 @@ $e = fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
   <meta name="robots" content="noindex, follow">
 <?php else: ?>
   <link rel="canonical" href="<?php echo $e($seo_url); ?>">
-<?php if (isset($hreflang_pages[$seo_path])): foreach ($hreflang_pages as $hl_path => $hl_lang): ?>
+<?php foreach ($hreflang_pages as $hl_lang => $hl_path): ?>
   <link rel="alternate" hreflang="<?php echo $hl_lang; ?>" href="<?php echo $e($site_url . $hl_path); ?>">
-<?php endforeach; endif; ?>
+<?php endforeach; ?>
 <?php endif; ?>
 
   <meta property="og:site_name" content="Cartelux">
@@ -95,10 +114,10 @@ $graph = [$org, [
     'url'        => $site_url . '/',
     'name'       => 'Cartelux',
     'publisher'  => ['@id' => $site_url . '/#organization'],
-    'inLanguage' => 'en',
+    'inLanguage' => ['en', 'fr', 'de'],
 ]];
 
-if ($seo_path === '/') {
+if ($seo_base_path === '/') {
     $graph[] = [
         '@type'               => 'SoftwareApplication',
         'name'                => 'Cartelux',
@@ -117,6 +136,7 @@ if (empty($seo['noindex'])) {
         'url'       => $seo_url,
         'name'      => $seo_title,
         'description' => $seo_desc,
+        'inLanguage' => $cx_lang ?: 'en',
         'isPartOf'  => ['@id' => $site_url . '/#website'],
         'about'     => ['@id' => $site_url . '/#organization'],
     ];

@@ -4,6 +4,9 @@
   var form = document.getElementById('demo-form');
   if (!form) return;
 
+  // Translated messages on /fr and /de (set by lang/build.php).
+  var T = window.CX_I18N || {};
+
   var submitButton = form.querySelector('.demo-form-submit');
   var submitLabel = form.querySelector('.demo-form-submit-label');
   var message = document.querySelector('.demo-form-message');
@@ -27,7 +30,7 @@
     };
 
     submitButton.disabled = true;
-    submitLabel.textContent = 'SENDING…';
+    submitLabel.textContent = T.sending || 'SENDING…';
     message.hidden = true;
 
     var controller = new AbortController();
@@ -47,20 +50,20 @@
             throw new Error((body.error || 'Request failed') + detail);
           }
 
-          submitLabel.textContent = 'SENT';
+          submitLabel.textContent = T.sent || 'SENT';
           form.querySelectorAll('input, select').forEach(function (input) { input.disabled = true; });
           message.hidden = false;
           message.classList.remove('demo-form-message--error');
-          message.textContent = "Thanks! Our team will be in touch shortly to schedule your demo.";
+          message.textContent = T.demoThanks || "Thanks! Our team will be in touch shortly to schedule your demo.";
         });
       })
       .catch(function (err) {
         clearTimeout(timeout);
         submitButton.disabled = false;
-        submitLabel.textContent = 'BOOK A DEMO';
+        submitLabel.textContent = T.book || 'BOOK A DEMO';
         message.hidden = false;
         message.classList.add('demo-form-message--error');
-        message.textContent = (err && err.message) || 'Something went wrong sending your request. Please try again or email us directly.';
+        message.textContent = T.demoError || (err && err.message) || 'Something went wrong sending your request. Please try again or email us directly.';
         if (window.turnstile && turnstileContainer) window.turnstile.reset(turnstileContainer);
       });
   });
