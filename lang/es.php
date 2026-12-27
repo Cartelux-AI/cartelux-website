@@ -124,6 +124,17 @@ return [
   'Phone' => 'Teléfono',
   'By submitting, you agree that Cartelux may contact you about this request. See our' => 'Al enviar este formulario, acepta que Cartelux se ponga en contacto con usted sobre esta solicitud. Consulte nuestra',
 
+  // Customer quotes (names and job titles stay as they are)
+  '“The Cartelux platform is a true evolution in automotive retail marketing.”' => '«La plataforma Cartelux es una verdadera evolución en el marketing de la distribución de automóviles.»',
+  '“Cartelux is enabling MINI to deliver cohesive, integrated digital campaigns in a way that was previously much more laborious.”' => '«Cartelux permite a MINI lanzar campañas digitales coherentes e integradas, algo que antes era mucho más laborioso.»',
+  '“Cartelux is the future of performance-driven retail marketing, offering an entirely new playground of marketing alignment across tiers.”' => '«Cartelux es el futuro del marketing de distribución orientado a resultados y abre un terreno completamente nuevo para alinear el marketing entre los distintos niveles.»',
+  '“Working with Cartelux we have been able to provide a new way for Kia to create engaging video content for its dealers at scale.”' => '«Trabajando con Cartelux hemos podido ofrecer a Kia una nueva forma de crear a gran escala contenidos de vídeo atractivos para sus concesionarios.»',
+  '“Cartelux allows dealers to participate in Google’s global knowledge pool, creating access to campaign professionality — simple and time efficient.”' => '«Cartelux permite a los concesionarios aprovechar el conocimiento global de Google y les da acceso a campañas profesionales, de forma sencilla y rápida.»',
+  '“Being able to innovate and deliver campaigns quickly will enhance our agility within a complex and highly competitive retail market.”' => '«Poder innovar y lanzar campañas con rapidez aumentará nuestra agilidad en un mercado minorista complejo y muy competitivo.»',
+  '“The pilot showcased the competitive advantage we gained by using the Cartelux software.”' => '«El proyecto piloto mostró la ventaja competitiva que obtuvimos al utilizar el software de Cartelux.»',
+  '“In a mere six months, we’ve implemented and deployed the Cartelux adtech solution. It enables our global network to effortlessly launch 60-second Google Ads campaigns, yielding unparalleled results while maintaining complete control over brand assets and messaging.”' => '«En apenas seis meses hemos implementado y desplegado la solución adtech de Cartelux. Permite a nuestra red global lanzar sin esfuerzo campañas de Google Ads en 60 segundos, con resultados inigualables y manteniendo el control total sobre los recursos y mensajes de la marca.»',
+  'Translated from English' => 'Traducido del inglés',
+
   // Messages shown by the form scripts
   'js' => [
     'sending' => 'ENVIANDO…',

@@ -124,6 +124,17 @@ return [
   'Phone' => '電話番号',
   'By submitting, you agree that Cartelux may contact you about this request. See our' => '送信すると、このご依頼について Cartelux からご連絡することに同意したものとみなされます。詳しくはこちら:',
 
+  // Customer quotes (names and job titles stay as they are)
+  '“The Cartelux platform is a true evolution in automotive retail marketing.”' => '「Cartelux のプラットフォームは、自動車販売マーケティングの真の進化です。」',
+  '“Cartelux is enabling MINI to deliver cohesive, integrated digital campaigns in a way that was previously much more laborious.”' => '「以前は非常に手間のかかっていた、一貫性のある統合的なデジタルキャンペーンを、MINI は Cartelux によって実現しています。」',
+  '“Cartelux is the future of performance-driven retail marketing, offering an entirely new playground of marketing alignment across tiers.”' => '「Cartelux は成果重視の販売マーケティングの未来です。各階層のマーケティングを連携させる、まったく新しい場を提供してくれます。」',
+  '“Working with Cartelux we have been able to provide a new way for Kia to create engaging video content for its dealers at scale.”' => '「Cartelux との協力により、Kia が販売店向けの魅力的な動画コンテンツを大規模に制作できる、新しい方法を提供できました。」',
+  '“Cartelux allows dealers to participate in Google’s global knowledge pool, creating access to campaign professionality — simple and time efficient.”' => '「Cartelux によって、販売店は Google のグローバルな知見を活用し、プロ品質のキャンペーンを実施できます。シンプルで、時間もかかりません。」',
+  '“Being able to innovate and deliver campaigns quickly will enhance our agility within a complex and highly competitive retail market.”' => '「革新を進め、キャンペーンを迅速に展開できることは、複雑で競争の激しい小売市場における当社の機動力を高めるでしょう。」',
+  '“The pilot showcased the competitive advantage we gained by using the Cartelux software.”' => '「パイロットプロジェクトは、Cartelux のソフトウェアの活用によって当社が得た競争優位性を示しました。」',
+  '“In a mere six months, we’ve implemented and deployed the Cartelux adtech solution. It enables our global network to effortlessly launch 60-second Google Ads campaigns, yielding unparalleled results while maintaining complete control over brand assets and messaging.”' => '「わずか6か月で、Cartelux のアドテクソリューションを導入し、展開しました。当社のグローバルネットワークは、60秒の Google 広告キャンペーンを手軽に開始できるようになり、ブランド素材とメッセージを完全に管理しながら、比類のない成果を上げています。」',
+  'Translated from English' => '英語からの翻訳',
+
   // Messages shown by the form scripts
   'js' => [
     'sending' => '送信中…',

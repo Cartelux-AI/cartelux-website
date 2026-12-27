@@ -124,6 +124,17 @@ return [
   'Phone' => 'โทรศัพท์',
   'By submitting, you agree that Cartelux may contact you about this request. See our' => 'เมื่อส่งแบบฟอร์มนี้ แสดงว่าคุณยินยอมให้ Cartelux ติดต่อคุณเกี่ยวกับคำขอนี้ ดู',
 
+  // Customer quotes (names and job titles stay as they are)
+  '“The Cartelux platform is a true evolution in automotive retail marketing.”' => '“แพลตฟอร์ม Cartelux คือวิวัฒนาการที่แท้จริงของการตลาดค้าปลีกยานยนต์”',
+  '“Cartelux is enabling MINI to deliver cohesive, integrated digital campaigns in a way that was previously much more laborious.”' => '“Cartelux ช่วยให้ MINI ทำแคมเปญดิจิทัลที่สอดคล้องและบูรณาการกันได้ ซึ่งก่อนหน้านี้ต้องใช้แรงงานมากกว่านี้มาก”',
+  '“Cartelux is the future of performance-driven retail marketing, offering an entirely new playground of marketing alignment across tiers.”' => '“Cartelux คืออนาคตของการตลาดค้าปลีกที่ขับเคลื่อนด้วยผลลัพธ์ และเปิดพื้นที่ใหม่ทั้งหมดในการประสานการตลาดระหว่างทุกระดับ”',
+  '“Working with Cartelux we have been able to provide a new way for Kia to create engaging video content for its dealers at scale.”' => '“การทำงานร่วมกับ Cartelux ทำให้เราสามารถนำเสนอวิธีใหม่ให้ Kia สร้างคอนเทนต์วิดีโอที่น่าสนใจสำหรับดีลเลอร์ได้ในวงกว้าง”',
+  '“Cartelux allows dealers to participate in Google’s global knowledge pool, creating access to campaign professionality — simple and time efficient.”' => '“Cartelux ช่วยให้ดีลเลอร์เข้าถึงคลังความรู้ระดับโลกของ Google และทำแคมเปญอย่างมืออาชีพได้ อย่างเรียบง่ายและประหยัดเวลา”',
+  '“Being able to innovate and deliver campaigns quickly will enhance our agility within a complex and highly competitive retail market.”' => '“ความสามารถในการสร้างสรรค์สิ่งใหม่และเปิดตัวแคมเปญได้อย่างรวดเร็วจะช่วยเพิ่มความคล่องตัวของเราในตลาดค้าปลีกที่ซับซ้อนและมีการแข่งขันสูง”',
+  '“The pilot showcased the competitive advantage we gained by using the Cartelux software.”' => '“โครงการนำร่องแสดงให้เห็นความได้เปรียบทางการแข่งขันที่เราได้รับจากการใช้ซอฟต์แวร์ Cartelux”',
+  '“In a mere six months, we’ve implemented and deployed the Cartelux adtech solution. It enables our global network to effortlessly launch 60-second Google Ads campaigns, yielding unparalleled results while maintaining complete control over brand assets and messaging.”' => '“ภายในเวลาเพียงหกเดือน เราได้ติดตั้งและเปิดใช้งานโซลูชันแอดเทคของ Cartelux ซึ่งช่วยให้เครือข่ายทั่วโลกของเราเปิดตัวแคมเปญ Google Ads ใน 60 วินาทีได้อย่างง่ายดาย ให้ผลลัพธ์ที่ไม่มีใครเทียบได้ พร้อมทั้งยังควบคุมชิ้นงานและข้อความของแบรนด์ได้อย่างสมบูรณ์”',
+  'Translated from English' => 'แปลจากภาษาอังกฤษ',
+
   // Messages shown by the form scripts
   'js' => [
     'sending' => 'กำลังส่ง…',

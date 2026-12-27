@@ -680,6 +680,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   pointer-events: none;
 }
 
+.quote-note, .case-quote p.quote-note { margin: var(--space-3) 0; font-family: var(--font-body); font-size: 0.85rem; font-weight: 400; }
+.testimonial-slide .quote-note { color: #fff; }
+.case-quote p.quote-note { color: var(--ink-soft); }
+
 .testimonial-slide blockquote {
   position: relative;
   margin: 0 0 var(--space-6);

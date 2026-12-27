@@ -7,10 +7,9 @@
  *   request-demo.php -> dist/fr/request-demo.html, ...
  *
  * Languages are listed in lang/languages.php. Copy lives in lang/<code>.php,
- * keyed by the English text. If a
- * template gains or changes a line that has no translation, the build stops and
+ * keyed by the English text. If a template gains or changes a line that has no translation, the build stops and
  * lists it, so an English line can't slip onto a translated page.
- * Customer quotes stay in English, marked lang="en".
+ * Customer quotes are translated and carry a "Translated from English" note.
  */
 
 const PAGES = ['index' => '/', 'solutions' => '/solutions', 'request-demo' => '/request-demo'];
@@ -70,9 +69,8 @@ foreach (array_diff(array_keys($languages), ['en']) as $lang) {
                 $out .= $part;
                 continue;
             }
-            if (preg_match('/^<(script|style|blockquote|cite)\b/', $part, $m)) {
+            if (preg_match('/^<(script|style|cite)\b/', $part, $m)) {
                 $skip = "</$m[1]>";
-                if ($m[1] === 'blockquote') $part = str_replace('<blockquote', '<blockquote lang="en"', $part);
             } elseif (preg_match('/^<div class="(name|role)">/', $part)) {
                 $skip = '</div>';
             }
@@ -101,6 +99,9 @@ foreach (array_diff(array_keys($languages), ['en']) as $lang) {
             }
             $out .= $part;
         }
+        // Say that customer quotes are translated: under each quote, above the name.
+        $note = '<p class="quote-note">' . htmlspecialchars($dict['Translated from English']) . '</p>';
+        $out = preg_replace('#</blockquote>(?=\s*<figcaption)|(?=<cite>)#', '$0' . $note, $out);
 
         // <option data-label>1 à 9</option> -> <option value="1 to 9">1 à 9</option>
         $en = array_flip($dict);
